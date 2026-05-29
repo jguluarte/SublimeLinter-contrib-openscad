@@ -1,0 +1,10 @@
+Thanks for installing!
+
+This package lints your .scad files using the openscad binary.
+
+- Make sure `openscad` is available on your PATH, or set the `executable`
+  setting to its full path.
+- On Windows, point `executable` at `openscad.com` (the console build).
+- Linting runs on save by default.
+
+Happy modeling!
